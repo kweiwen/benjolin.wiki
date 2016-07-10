@@ -20,4 +20,4 @@ if you choose a big cap as the image in my case, solder ic sockets first otherwi
 # step 6 - finish the back side and connectors
 <img src="https://cloud.githubusercontent.com/assets/15021145/16715427/c632b566-4711-11e6-9e4c-f30dcc4a72f2.jpg" width="480">
 
-finish the capacitor and header on the back side, and you can start to solder potentiometers, switch and jacks with the panel mounted (there's a chance you could't mount the panel with pcb if you didn't do this at the same time).
+finish the capacitor and header on the back side, and you can start to solder potentiometers, switch and jacks with the panel mounted (if you didn't do this at the same time, there's a chance you could't mount the panel with pcb ).
