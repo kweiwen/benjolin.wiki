@@ -3,11 +3,13 @@
 
 <img src="https://cloud.githubusercontent.com/assets/15021145/16715424/c62b0d48-4711-11e6-862d-eb36a37582ec.JPG" width="480">
 
-strating from the front side, placing diode with the right direction 
+starting from the front side, placing diode with the right direction 
 
 # step 2 - resistors & transistors
 
 <img src="https://cloud.githubusercontent.com/assets/15021145/16715426/c62fdfc6-4711-11e6-9104-2e75d8c8ce99.JPG" width="480">
+
+solder the resistors first and then transistors(78l09, 79l09, bc547)
 
 # step 3 - capacitor(beware c9)
 
