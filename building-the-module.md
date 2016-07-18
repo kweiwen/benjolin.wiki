@@ -15,7 +15,7 @@ strating from the front side, placing diode with the right direction
 
 <img src="https://cloud.githubusercontent.com/assets/15021145/16715422/c6299ad0-4711-11e6-8d47-e616423e92de.JPG" width="480">
 
-if you choose a big cap as the image in my case, solder ic sockets first otherwise there's no room for the iron
+if you choose a big cap as the image in my case, solder ic sockets first otherwise there's no room for the iron to solder the ic sockets
 
 # step 6 - finish the back side and connectors
 <img src="https://cloud.githubusercontent.com/assets/15021145/16715427/c632b566-4711-11e6-9e4c-f30dcc4a72f2.jpg" width="480">
