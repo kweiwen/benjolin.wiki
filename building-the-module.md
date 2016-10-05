@@ -9,7 +9,7 @@ starting from the front side, placing diode with the right direction
 
 <img src="https://cloud.githubusercontent.com/assets/15021145/16715426/c62fdfc6-4711-11e6-9104-2e75d8c8ce99.JPG" width="480">
 
-solder the resistors first and then transistors(78l09, 79l09, bc547)
+solder the resistors first and then transistors(78l09, 79l09, bc547), beware the R49 in the left side of VR8 should be 510 not 510k(sorry! i must be dizzy when i draw the cad).
 
 # step 3 - capacitor(beware c9)
 
